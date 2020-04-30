@@ -86,8 +86,6 @@ Welcome to the Docker-Project wiki!
    
 ## 6. Docker-compose up:
   * *For docker compose up, use command* `docker-compose up` *to complete the setup.*
-  
-![Docker Compose Up](Process%20Screenshots/Docker-compose-up.png)
 
 
 ## 7. Running Joomla WebApp:
@@ -96,15 +94,9 @@ Welcome to the Docker-Project wiki!
 #### Note: 
   *If you want to use any other port then you have to mention it in your docker-compose file.*
   
-![Joomla Web Page](Process%20Screenshots/joomla-webpage.png)
-
-
 ## 8. Docker-compose start stop:
    * *To stop docker-compose, use command* `docker-compose stop`. *To start docker-compose use command* `docker compose start`.
-   
-![Docker-compose-start-stop](Process%20Screenshots/Docker-compose-start-stop.png)
-
-
+ 
 ## 9. Docker-compose down:
   * *You can easily stop the containers using command* `docker compose down` 
 ![Dpcker-copose-down](Process%20Screenshots/Docker-compose-down.png)
